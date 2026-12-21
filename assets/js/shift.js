@@ -1,4 +1,4 @@
-const frontWords = new Array("aaa", "bbb", "ccc");
+const frontWords = ["aaa", "bbb", "ccc"];
 
 const removedFirstWord = frontWords.shift();
 console.log(removedFirstWord);

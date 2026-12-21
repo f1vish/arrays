@@ -1,4 +1,4 @@
-const englishVowels = new Array("a", "e", "i", "o", "u", "y");
+const englishVowels = ["a", "e", "i", "o", "u", "y"];
 
 function countVowels(str, vowelsArray) {
   const lowerCaseText = str.toLowerCase();
